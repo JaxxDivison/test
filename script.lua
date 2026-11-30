@@ -7,16 +7,15 @@
  Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
 ]=]
 
--- Instances: 146 | Scripts: 7 | Modules: 4 | Tags: 0
+-- Instances: 147 | Scripts: 8 | Modules: 4 | Tags: 0
 local G2L = {};
 
--- StarterGui.own ss
+-- ReplicatedStorage.MainModule.ScreenGui
 G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
-G2L["1"]["Name"] = [[own ss]];
 G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
 
 
--- StarterGui.own ss.Topbar
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar
 G2L["2"] = Instance.new("Frame", G2L["1"]);
 G2L["2"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["2"]["BackgroundTransparency"] = 0.6;
@@ -27,12 +26,12 @@ G2L["2"]["Position"] = UDim2.new(0.23216, 0, 0.22079, 0);
 G2L["2"]["Size"] = UDim2.new(0, 467, 0, 24);
 
 
--- StarterGui.own ss.Topbar.Drag
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Drag
 G2L["3"] = Instance.new("LocalScript", G2L["2"]);
 G2L["3"]["Name"] = [[Drag]];
 
 
--- StarterGui.own ss.Topbar.Main
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main
 G2L["4"] = Instance.new("Frame", G2L["2"]);
 G2L["4"]["BackgroundColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["4"]["BackgroundTransparency"] = 0.6;
@@ -43,7 +42,7 @@ G2L["4"]["Position"] = UDim2.new(0, 0, 1, 0);
 G2L["4"]["Size"] = UDim2.new(0, 467, 0, 265);
 
 
--- StarterGui.own ss.Topbar.Main.Cle
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Cle
 G2L["5"] = Instance.new("TextButton", G2L["4"]);
 G2L["5"]["BackgroundColor3"] = Color3.fromRGB(60, 60, 60);
 G2L["5"]["BorderColor3"] = Color3.fromRGB(27, 42, 53);
@@ -58,12 +57,12 @@ G2L["5"]["TextSize"] = 23;
 G2L["5"]["TextWrapped"] = true;
 
 
--- StarterGui.own ss.Topbar.Main.Cle.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Cle.LocalScript
 G2L["6"] = Instance.new("LocalScript", G2L["5"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.Exe
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe
 G2L["7"] = Instance.new("TextButton", G2L["4"]);
 G2L["7"]["BackgroundColor3"] = Color3.fromRGB(60, 60, 60);
 G2L["7"]["BorderColor3"] = Color3.fromRGB(27, 42, 53);
@@ -78,37 +77,37 @@ G2L["7"]["TextSize"] = 25;
 G2L["7"]["TextWrapped"] = true;
 
 
--- StarterGui.own ss.Topbar.Main.Exe.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.LocalScript
 G2L["8"] = Instance.new("LocalScript", G2L["7"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.Exe.Script
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.Script
 G2L["9"] = Instance.new("Script", G2L["7"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.Exe.Script.Loadstring
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.Script.Loadstring
 G2L["a"] = Instance.new("ModuleScript", G2L["9"]);
 G2L["a"]["Name"] = [[Loadstring]];
 
 
--- StarterGui.own ss.Topbar.Main.Exe.Script.Loadstring.FiOne
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.Script.Loadstring.FiOne
 G2L["b"] = Instance.new("ModuleScript", G2L["a"]);
 G2L["b"]["Name"] = [[FiOne]];
 
 
--- StarterGui.own ss.Topbar.Main.Exe.Script.Loadstring.Yueliang
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.Script.Loadstring.Yueliang
 G2L["c"] = Instance.new("ModuleScript", G2L["a"]);
 G2L["c"]["Name"] = [[Yueliang]];
 
 
--- StarterGui.own ss.Topbar.Main.Exe.RemoteEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.RemoteEvent
 G2L["d"] = Instance.new("RemoteEvent", G2L["7"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6
 G2L["e"] = Instance.new("TextButton", G2L["4"]);
 G2L["e"]["BackgroundColor3"] = Color3.fromRGB(60, 60, 60);
 G2L["e"]["BorderColor3"] = Color3.fromRGB(27, 42, 53);
@@ -123,185 +122,185 @@ G2L["e"]["TextSize"] = 25;
 G2L["e"]["TextWrapped"] = true;
 
 
--- StarterGui.own ss.Topbar.Main.R6.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.LocalScript
 G2L["f"] = Instance.new("LocalScript", G2L["e"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6.LocalScript.Script
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.LocalScript.Script
 G2L["10"] = Instance.new("Script", G2L["f"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6.LocalScript.RemoteEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.LocalScript.RemoteEvent
 G2L["11"] = Instance.new("RemoteEvent", G2L["f"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6
 G2L["12"] = Instance.new("ModuleScript", G2L["e"]);
 G2L["12"]["Name"] = [[R6]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter
 G2L["13"] = Instance.new("Model", G2L["12"]);
 G2L["13"]["Name"] = [[DefaultCharacter]];
 G2L["13"]["WorldPivot"] = CFrame.new(-24.54765, 2.5, -0.46828, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate
 G2L["14"] = Instance.new("LocalScript", G2L["13"]);
 G2L["14"]["Name"] = [[Animate]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.ScaleDampeningPercent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.ScaleDampeningPercent
 G2L["15"] = Instance.new("NumberValue", G2L["14"]);
 G2L["15"]["Name"] = [[ScaleDampeningPercent]];
 G2L["15"]["Value"] = 0.4;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.sit
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.sit
 G2L["16"] = Instance.new("StringValue", G2L["14"]);
 G2L["16"]["Name"] = [[sit]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.sit.SitAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.sit.SitAnim
 G2L["17"] = Instance.new("Animation", G2L["16"]);
 G2L["17"]["AnimationId"] = [[http://www.roblox.com/asset/?id=178130996]];
 G2L["17"]["Name"] = [[SitAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.fall
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.fall
 G2L["18"] = Instance.new("StringValue", G2L["14"]);
 G2L["18"]["Name"] = [[fall]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.fall.FallAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.fall.FallAnim
 G2L["19"] = Instance.new("Animation", G2L["18"]);
 G2L["19"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180436148]];
 G2L["19"]["Name"] = [[FallAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.toolnone
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.toolnone
 G2L["1a"] = Instance.new("StringValue", G2L["14"]);
 G2L["1a"]["Name"] = [[toolnone]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.toolnone.ToolNoneAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.toolnone.ToolNoneAnim
 G2L["1b"] = Instance.new("Animation", G2L["1a"]);
 G2L["1b"]["AnimationId"] = [[http://www.roblox.com/asset/?id=182393478]];
 G2L["1b"]["Name"] = [[ToolNoneAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.climb
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.climb
 G2L["1c"] = Instance.new("StringValue", G2L["14"]);
 G2L["1c"]["Name"] = [[climb]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.climb.ClimbAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.climb.ClimbAnim
 G2L["1d"] = Instance.new("Animation", G2L["1c"]);
 G2L["1d"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180436334]];
 G2L["1d"]["Name"] = [[ClimbAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.jump
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.jump
 G2L["1e"] = Instance.new("StringValue", G2L["14"]);
 G2L["1e"]["Name"] = [[jump]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.jump.JumpAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.jump.JumpAnim
 G2L["1f"] = Instance.new("Animation", G2L["1e"]);
 G2L["1f"]["AnimationId"] = [[http://www.roblox.com/asset/?id=125750702]];
 G2L["1f"]["Name"] = [[JumpAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.run
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.run
 G2L["20"] = Instance.new("StringValue", G2L["14"]);
 G2L["20"]["Name"] = [[run]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.run.RunAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.run.RunAnim
 G2L["21"] = Instance.new("Animation", G2L["20"]);
 G2L["21"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180426354]];
 G2L["21"]["Name"] = [[RunAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.walk
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.walk
 G2L["22"] = Instance.new("StringValue", G2L["14"]);
 G2L["22"]["Name"] = [[walk]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.walk.WalkAnim
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.walk.WalkAnim
 G2L["23"] = Instance.new("Animation", G2L["22"]);
 G2L["23"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180426354]];
 G2L["23"]["Name"] = [[WalkAnim]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle
 G2L["24"] = Instance.new("StringValue", G2L["14"]);
 G2L["24"]["Name"] = [[idle]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation2
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation2
 G2L["25"] = Instance.new("Animation", G2L["24"]);
 G2L["25"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180435792]];
 G2L["25"]["Name"] = [[Animation2]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation2.Weight
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation2.Weight
 G2L["26"] = Instance.new("NumberValue", G2L["25"]);
 G2L["26"]["Name"] = [[Weight]];
 G2L["26"]["Value"] = 1;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation1
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation1
 G2L["27"] = Instance.new("Animation", G2L["24"]);
 G2L["27"]["AnimationId"] = [[http://www.roblox.com/asset/?id=180435571]];
 G2L["27"]["Name"] = [[Animation1]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation1.Weight
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate.idle.Animation1.Weight
 G2L["28"] = Instance.new("NumberValue", G2L["27"]);
 G2L["28"]["Name"] = [[Weight]];
 G2L["28"]["Value"] = 9;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Health
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Health
 G2L["29"] = Instance.new("Script", G2L["13"]);
 G2L["29"]["Name"] = [[Health]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Sound
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Sound
 G2L["2a"] = Instance.new("Script", G2L["13"]);
 G2L["2a"]["Name"] = [[Sound]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Sound.LocalSound
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Sound.LocalSound
 G2L["2b"] = Instance.new("LocalScript", G2L["2a"]);
 G2L["2b"]["Name"] = [[LocalSound]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Humanoid
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid
 G2L["2c"] = Instance.new("Humanoid", G2L["13"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Jump
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Jump
 G2L["2d"] = Instance.new("LocalScript", G2L["2c"]);
 G2L["2d"]["Name"] = [[Jump]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Respawn
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Respawn
 G2L["2e"] = Instance.new("Script", G2L["2c"]);
 G2L["2e"]["Name"] = [[Respawn]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Animator
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Animator
 G2L["2f"] = Instance.new("Animator", G2L["2c"]);
 
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart
 G2L["30"] = Instance.new("Part", G2L["13"]);
 G2L["30"]["BottomSurface"] = Enum.SurfaceType.Smooth;
 G2L["30"]["CFrame"] = CFrame.new(-0.90572, 2.00001, -0.54385, 0.3455, -0, -0.93842, 0, 1, -0, 0.93842, 0, 0.3455);
@@ -315,7 +314,7 @@ G2L["30"]["TopSurface"] = Enum.SurfaceType.Smooth;
 G2L["30"]["Transparency"] = 1;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.RootJoint
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.RootJoint
 G2L["31"] = Instance.new("Motor6D", G2L["30"]);
 G2L["31"]["C0"] = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, -0);
 G2L["31"]["C1"] = CFrame.new(0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, -0);
@@ -323,19 +322,19 @@ G2L["31"]["MaxVelocity"] = 0.1;
 G2L["31"]["Name"] = [[RootJoint]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.RootAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.RootAttachment
 G2L["32"] = Instance.new("Attachment", G2L["30"]);
 G2L["32"]["Name"] = [[RootAttachment]];
 G2L["32"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["32"]["WorldCFrame"] = CFrame.new(-0.90572, 2.00001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.HumanoidRootPart.CharacterSoundEvent
 G2L["33"] = Instance.new("RemoteEvent", G2L["30"]);
 G2L["33"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Leg
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Leg
 G2L["34"] = Instance.new("Part", G2L["13"]);
 G2L["34"]["BottomSurface"] = Enum.SurfaceType.Smooth;
 G2L["34"]["CFrame"] = CFrame.new(-0.73297, 0.00001, -0.07464, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
@@ -347,7 +346,7 @@ G2L["34"]["Rotation"] = Vector3.new(0, -69.787, 0);
 G2L["34"]["Size"] = Vector3.new(1, 2, 1);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Leg.RightFootAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Leg.RightFootAttachment
 G2L["35"] = Instance.new("Attachment", G2L["34"]);
 G2L["35"]["CFrame"] = CFrame.new(0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["35"]["Name"] = [[RightFootAttachment]];
@@ -355,12 +354,12 @@ G2L["35"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["35"]["WorldCFrame"] = CFrame.new(-0.73297, -0.99999, -0.07464, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Leg.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Leg.CharacterSoundEvent
 G2L["36"] = Instance.new("RemoteEvent", G2L["34"]);
 G2L["36"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Leg
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Leg
 G2L["37"] = Instance.new("Part", G2L["13"]);
 G2L["37"]["BottomSurface"] = Enum.SurfaceType.Smooth;
 G2L["37"]["CFrame"] = CFrame.new(-1.07847, 0.00001, -1.01306, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
@@ -372,7 +371,7 @@ G2L["37"]["Rotation"] = Vector3.new(0, -69.787, 0);
 G2L["37"]["Size"] = Vector3.new(1, 2, 1);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Leg.LeftFootAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Leg.LeftFootAttachment
 G2L["38"] = Instance.new("Attachment", G2L["37"]);
 G2L["38"]["CFrame"] = CFrame.new(0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["38"]["Name"] = [[LeftFootAttachment]];
@@ -380,12 +379,12 @@ G2L["38"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["38"]["WorldCFrame"] = CFrame.new(-1.07847, -0.99999, -1.01306, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Leg.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Leg.CharacterSoundEvent
 G2L["39"] = Instance.new("RemoteEvent", G2L["37"]);
 G2L["39"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Arm
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Arm
 G2L["3a"] = Instance.new("Part", G2L["13"]);
 G2L["3a"]["CFrame"] = CFrame.new(-0.38747, 2.00001, 0.86378, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 G2L["3a"]["CanCollide"] = false;
@@ -396,7 +395,7 @@ G2L["3a"]["Rotation"] = Vector3.new(0, -69.787, 0);
 G2L["3a"]["Size"] = Vector3.new(1, 2, 1);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.RightGripAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.RightGripAttachment
 G2L["3b"] = Instance.new("Attachment", G2L["3a"]);
 G2L["3b"]["CFrame"] = CFrame.new(0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["3b"]["Name"] = [[RightGripAttachment]];
@@ -404,7 +403,7 @@ G2L["3b"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["3b"]["WorldCFrame"] = CFrame.new(-0.38747, 1.00001, 0.86378, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.RightShoulderAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.RightShoulderAttachment
 G2L["3c"] = Instance.new("Attachment", G2L["3a"]);
 G2L["3c"]["CFrame"] = CFrame.new(0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["3c"]["Name"] = [[RightShoulderAttachment]];
@@ -412,12 +411,12 @@ G2L["3c"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["3c"]["WorldCFrame"] = CFrame.new(-0.38747, 3.00001, 0.86378, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Right Arm.CharacterSoundEvent
 G2L["3d"] = Instance.new("RemoteEvent", G2L["3a"]);
 G2L["3d"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Arm
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Arm
 G2L["3e"] = Instance.new("Part", G2L["13"]);
 G2L["3e"]["CFrame"] = CFrame.new(-1.42398, 2.00001, -1.95148, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 G2L["3e"]["CanCollide"] = false;
@@ -428,7 +427,7 @@ G2L["3e"]["Rotation"] = Vector3.new(0, -69.787, 0);
 G2L["3e"]["Size"] = Vector3.new(1, 2, 1);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.LeftGripAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.LeftGripAttachment
 G2L["3f"] = Instance.new("Attachment", G2L["3e"]);
 G2L["3f"]["CFrame"] = CFrame.new(0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["3f"]["Name"] = [[LeftGripAttachment]];
@@ -436,7 +435,7 @@ G2L["3f"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["3f"]["WorldCFrame"] = CFrame.new(-1.42398, 1.00001, -1.95148, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.LeftShoulderAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.LeftShoulderAttachment
 G2L["40"] = Instance.new("Attachment", G2L["3e"]);
 G2L["40"]["CFrame"] = CFrame.new(0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["40"]["Name"] = [[LeftShoulderAttachment]];
@@ -444,12 +443,12 @@ G2L["40"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["40"]["WorldCFrame"] = CFrame.new(-1.42398, 3.00001, -1.95148, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Left Arm.CharacterSoundEvent
 G2L["41"] = Instance.new("RemoteEvent", G2L["3e"]);
 G2L["41"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso
 G2L["42"] = Instance.new("Part", G2L["13"]);
 G2L["42"]["CFrame"] = CFrame.new(-0.90572, 2.00001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 G2L["42"]["Color"] = Color3.fromRGB(173, 173, 173);
@@ -461,7 +460,7 @@ G2L["42"]["Rotation"] = Vector3.new(0, -69.787, 0);
 G2L["42"]["Size"] = Vector3.new(2, 2, 1);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.Neck
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.Neck
 G2L["43"] = Instance.new("Motor6D", G2L["42"]);
 G2L["43"]["C0"] = CFrame.new(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, 1, -0);
 G2L["43"]["C1"] = CFrame.new(0, -0.5, 0, -1, 0, 0, 0, 0, 1, 0, 1, -0);
@@ -469,7 +468,7 @@ G2L["43"]["MaxVelocity"] = 0.1;
 G2L["43"]["Name"] = [[Neck]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.Left Hip
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.Left Hip
 G2L["44"] = Instance.new("Motor6D", G2L["42"]);
 G2L["44"]["C0"] = CFrame.new(-1, -1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0);
 G2L["44"]["C1"] = CFrame.new(-0.5, 1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0);
@@ -477,7 +476,7 @@ G2L["44"]["MaxVelocity"] = 0.1;
 G2L["44"]["Name"] = [[Left Hip]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.Right Hip
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.Right Hip
 G2L["45"] = Instance.new("Motor6D", G2L["42"]);
 G2L["45"]["C0"] = CFrame.new(1, -1, 0, 0, 0, 1, 0, 1, -0, -1, 0, 0);
 G2L["45"]["C1"] = CFrame.new(0.5, 1, 0, 0, 0, 1, 0, 1, -0, -1, 0, 0);
@@ -485,7 +484,7 @@ G2L["45"]["MaxVelocity"] = 0.1;
 G2L["45"]["Name"] = [[Right Hip]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.Left Shoulder
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.Left Shoulder
 G2L["46"] = Instance.new("Motor6D", G2L["42"]);
 G2L["46"]["C0"] = CFrame.new(-1, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0);
 G2L["46"]["C1"] = CFrame.new(0.5, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0);
@@ -493,7 +492,7 @@ G2L["46"]["MaxVelocity"] = 0.1;
 G2L["46"]["Name"] = [[Left Shoulder]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.Right Shoulder
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.Right Shoulder
 G2L["47"] = Instance.new("Motor6D", G2L["42"]);
 G2L["47"]["C0"] = CFrame.new(1, 0.5, 0, 0, 0, 1, 0, 1, -0, -1, 0, 0);
 G2L["47"]["C1"] = CFrame.new(-0.5, 0.5, 0, 0, 0, 1, 0, 1, -0, -1, 0, 0);
@@ -501,7 +500,7 @@ G2L["47"]["MaxVelocity"] = 0.1;
 G2L["47"]["Name"] = [[Right Shoulder]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistBackAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistBackAttachment
 G2L["48"] = Instance.new("Attachment", G2L["42"]);
 G2L["48"]["CFrame"] = CFrame.new(0, -1, 0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["48"]["Name"] = [[WaistBackAttachment]];
@@ -509,7 +508,7 @@ G2L["48"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["48"]["WorldCFrame"] = CFrame.new(-1.37493, 1.00001, -0.3711, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistCenterAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistCenterAttachment
 G2L["49"] = Instance.new("Attachment", G2L["42"]);
 G2L["49"]["CFrame"] = CFrame.new(0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["49"]["Name"] = [[WaistCenterAttachment]];
@@ -517,7 +516,7 @@ G2L["49"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["49"]["WorldCFrame"] = CFrame.new(-0.90572, 1.00001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistFrontAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.WaistFrontAttachment
 G2L["4a"] = Instance.new("Attachment", G2L["42"]);
 G2L["4a"]["CFrame"] = CFrame.new(0, -1, -0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4a"]["Name"] = [[WaistFrontAttachment]];
@@ -525,7 +524,7 @@ G2L["4a"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4a"]["WorldCFrame"] = CFrame.new(-0.43651, 1.00001, -0.7166, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.RightCollarAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.RightCollarAttachment
 G2L["4b"] = Instance.new("Attachment", G2L["42"]);
 G2L["4b"]["CFrame"] = CFrame.new(1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4b"]["Name"] = [[RightCollarAttachment]];
@@ -533,7 +532,7 @@ G2L["4b"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4b"]["WorldCFrame"] = CFrame.new(-0.56022, 3.00001, 0.39457, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.LeftCollarAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.LeftCollarAttachment
 G2L["4c"] = Instance.new("Attachment", G2L["42"]);
 G2L["4c"]["CFrame"] = CFrame.new(-1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4c"]["Name"] = [[LeftCollarAttachment]];
@@ -541,7 +540,7 @@ G2L["4c"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4c"]["WorldCFrame"] = CFrame.new(-1.25123, 3.00001, -1.48227, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.BodyBackAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.BodyBackAttachment
 G2L["4d"] = Instance.new("Attachment", G2L["42"]);
 G2L["4d"]["CFrame"] = CFrame.new(0, 0, 0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4d"]["Name"] = [[BodyBackAttachment]];
@@ -549,7 +548,7 @@ G2L["4d"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4d"]["WorldCFrame"] = CFrame.new(-1.37493, 2.00001, -0.3711, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.BodyFrontAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.BodyFrontAttachment
 G2L["4e"] = Instance.new("Attachment", G2L["42"]);
 G2L["4e"]["CFrame"] = CFrame.new(0, 0, -0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4e"]["Name"] = [[BodyFrontAttachment]];
@@ -557,7 +556,7 @@ G2L["4e"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4e"]["WorldCFrame"] = CFrame.new(-0.43651, 2.00001, -0.7166, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.NeckAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.NeckAttachment
 G2L["4f"] = Instance.new("Attachment", G2L["42"]);
 G2L["4f"]["CFrame"] = CFrame.new(0, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["4f"]["Name"] = [[NeckAttachment]];
@@ -565,17 +564,17 @@ G2L["4f"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["4f"]["WorldCFrame"] = CFrame.new(-0.90572, 3.00001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.roblox
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.roblox
 G2L["50"] = Instance.new("Decal", G2L["42"]);
 G2L["50"]["Name"] = [[roblox]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Torso.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Torso.CharacterSoundEvent
 G2L["51"] = Instance.new("RemoteEvent", G2L["42"]);
 G2L["51"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head
 G2L["52"] = Instance.new("Part", G2L["13"]);
 G2L["52"]["CFrame"] = CFrame.new(-0.90572, 3.50001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 G2L["52"]["Color"] = Color3.fromRGB(173, 173, 173);
@@ -586,7 +585,7 @@ G2L["52"]["Size"] = Vector3.new(2, 1, 1);
 G2L["52"]["TopSurface"] = Enum.SurfaceType.Smooth;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
 G2L["53"] = Instance.new("Sound", G2L["52"]);
 G2L["53"]["Looped"] = true;
 G2L["53"]["Name"] = [[Climbing]];
@@ -596,12 +595,12 @@ G2L["53"]["SoundId"] = [[rbxasset://sounds/action_footsteps_plastic.mp3]];
 G2L["53"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
 G2L["54"] = Instance.new("RemoteEvent", G2L["53"]);
 G2L["54"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
 G2L["55"] = Instance.new("Sound", G2L["52"]);
 G2L["55"]["Looped"] = true;
 G2L["55"]["Name"] = [[Swimming]];
@@ -612,12 +611,12 @@ G2L["55"]["SoundId"] = [[rbxasset://sounds/action_swim.mp3]];
 G2L["55"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
 G2L["56"] = Instance.new("RemoteEvent", G2L["55"]);
 G2L["56"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
 G2L["57"] = Instance.new("Sound", G2L["52"]);
 G2L["57"]["Looped"] = true;
 G2L["57"]["Name"] = [[Running]];
@@ -629,12 +628,12 @@ G2L["57"]["TimePosition"] = 0.83446;
 G2L["57"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
 G2L["58"] = Instance.new("RemoteEvent", G2L["57"]);
 G2L["58"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
 G2L["59"] = Instance.new("Sound", G2L["52"]);
 G2L["59"]["Name"] = [[Splash]];
 G2L["59"]["RollOffMaxDistance"] = 150;
@@ -643,12 +642,12 @@ G2L["59"]["SoundId"] = [[rbxasset://sounds/impact_water.mp3]];
 G2L["59"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
 G2L["5a"] = Instance.new("RemoteEvent", G2L["59"]);
 G2L["5a"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
 G2L["5b"] = Instance.new("Sound", G2L["52"]);
 G2L["5b"]["Name"] = [[Landing]];
 G2L["5b"]["RollOffMaxDistance"] = 150;
@@ -657,12 +656,12 @@ G2L["5b"]["SoundId"] = [[rbxasset://sounds/action_jump_land.mp3]];
 G2L["5b"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
 G2L["5c"] = Instance.new("RemoteEvent", G2L["5b"]);
 G2L["5c"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
 G2L["5d"] = Instance.new("Sound", G2L["52"]);
 G2L["5d"]["Name"] = [[Jumping]];
 G2L["5d"]["RollOffMaxDistance"] = 150;
@@ -671,12 +670,12 @@ G2L["5d"]["SoundId"] = [[rbxasset://sounds/action_jump.mp3]];
 G2L["5d"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
 G2L["5e"] = Instance.new("RemoteEvent", G2L["5d"]);
 G2L["5e"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
 G2L["5f"] = Instance.new("Sound", G2L["52"]);
 G2L["5f"]["Looped"] = true;
 G2L["5f"]["Name"] = [[FreeFalling]];
@@ -687,12 +686,12 @@ G2L["5f"]["TimePosition"] = 0.11429;
 G2L["5f"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
 G2L["60"] = Instance.new("RemoteEvent", G2L["5f"]);
 G2L["60"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
 G2L["61"] = Instance.new("Sound", G2L["52"]);
 G2L["61"]["Name"] = [[Died]];
 G2L["61"]["RollOffMaxDistance"] = 150;
@@ -701,12 +700,12 @@ G2L["61"]["SoundId"] = [[rbxasset://sounds/uuhhh.mp3]];
 G2L["61"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
 G2L["62"] = Instance.new("RemoteEvent", G2L["61"]);
 G2L["62"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
 G2L["63"] = Instance.new("Sound", G2L["52"]);
 G2L["63"]["Name"] = [[GettingUp]];
 G2L["63"]["RollOffMaxDistance"] = 150;
@@ -715,12 +714,12 @@ G2L["63"]["SoundId"] = [[rbxasset://sounds/action_get_up.mp3]];
 G2L["63"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
 G2L["64"] = Instance.new("RemoteEvent", G2L["63"]);
 G2L["64"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
 G2L["65"] = Instance.new("Sound", G2L["52"]);
 G2L["65"]["Name"] = [[GettingUp]];
 G2L["65"]["RollOffMaxDistance"] = 150;
@@ -729,12 +728,12 @@ G2L["65"]["SoundId"] = [[rbxasset://sounds/action_get_up.mp3]];
 G2L["65"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
 G2L["66"] = Instance.new("RemoteEvent", G2L["65"]);
 G2L["66"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
 G2L["67"] = Instance.new("Sound", G2L["52"]);
 G2L["67"]["Name"] = [[Died]];
 G2L["67"]["RollOffMaxDistance"] = 150;
@@ -743,12 +742,12 @@ G2L["67"]["SoundId"] = [[rbxasset://sounds/uuhhh.mp3]];
 G2L["67"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
 G2L["68"] = Instance.new("RemoteEvent", G2L["67"]);
 G2L["68"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
 G2L["69"] = Instance.new("Sound", G2L["52"]);
 G2L["69"]["Looped"] = true;
 G2L["69"]["Name"] = [[FreeFalling]];
@@ -758,12 +757,12 @@ G2L["69"]["SoundId"] = [[rbxasset://sounds/action_falling.mp3]];
 G2L["69"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
 G2L["6a"] = Instance.new("RemoteEvent", G2L["69"]);
 G2L["6a"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
 G2L["6b"] = Instance.new("Sound", G2L["52"]);
 G2L["6b"]["Name"] = [[Jumping]];
 G2L["6b"]["RollOffMaxDistance"] = 150;
@@ -772,12 +771,12 @@ G2L["6b"]["SoundId"] = [[rbxasset://sounds/action_jump.mp3]];
 G2L["6b"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
 G2L["6c"] = Instance.new("RemoteEvent", G2L["6b"]);
 G2L["6c"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
 G2L["6d"] = Instance.new("Sound", G2L["52"]);
 G2L["6d"]["Name"] = [[Landing]];
 G2L["6d"]["RollOffMaxDistance"] = 150;
@@ -786,12 +785,12 @@ G2L["6d"]["SoundId"] = [[rbxasset://sounds/action_jump_land.mp3]];
 G2L["6d"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
 G2L["6e"] = Instance.new("RemoteEvent", G2L["6d"]);
 G2L["6e"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
 G2L["6f"] = Instance.new("Sound", G2L["52"]);
 G2L["6f"]["Name"] = [[Splash]];
 G2L["6f"]["RollOffMaxDistance"] = 150;
@@ -800,12 +799,12 @@ G2L["6f"]["SoundId"] = [[rbxasset://sounds/impact_water.mp3]];
 G2L["6f"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
 G2L["70"] = Instance.new("RemoteEvent", G2L["6f"]);
 G2L["70"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
 G2L["71"] = Instance.new("Sound", G2L["52"]);
 G2L["71"]["Looped"] = true;
 G2L["71"]["Name"] = [[Running]];
@@ -816,12 +815,12 @@ G2L["71"]["SoundId"] = [[rbxasset://sounds/action_footsteps_plastic.mp3]];
 G2L["71"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
 G2L["72"] = Instance.new("RemoteEvent", G2L["71"]);
 G2L["72"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
 G2L["73"] = Instance.new("Sound", G2L["52"]);
 G2L["73"]["Looped"] = true;
 G2L["73"]["Name"] = [[Swimming]];
@@ -832,12 +831,12 @@ G2L["73"]["SoundId"] = [[rbxasset://sounds/action_swim.mp3]];
 G2L["73"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
 G2L["74"] = Instance.new("RemoteEvent", G2L["73"]);
 G2L["74"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
 G2L["75"] = Instance.new("Sound", G2L["52"]);
 G2L["75"]["Looped"] = true;
 G2L["75"]["Name"] = [[Climbing]];
@@ -847,12 +846,12 @@ G2L["75"]["SoundId"] = [[rbxasset://sounds/action_footsteps_plastic.mp3]];
 G2L["75"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
 G2L["76"] = Instance.new("RemoteEvent", G2L["75"]);
 G2L["76"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp
 G2L["77"] = Instance.new("Sound", G2L["52"]);
 G2L["77"]["Name"] = [[GettingUp]];
 G2L["77"]["RollOffMaxDistance"] = 150;
@@ -861,12 +860,12 @@ G2L["77"]["SoundId"] = [[rbxasset://sounds/action_get_up.mp3]];
 G2L["77"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.GettingUp.CharacterSoundEvent
 G2L["78"] = Instance.new("RemoteEvent", G2L["77"]);
 G2L["78"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died
 G2L["79"] = Instance.new("Sound", G2L["52"]);
 G2L["79"]["Name"] = [[Died]];
 G2L["79"]["RollOffMaxDistance"] = 150;
@@ -875,12 +874,12 @@ G2L["79"]["SoundId"] = [[rbxasset://sounds/uuhhh.mp3]];
 G2L["79"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Died.CharacterSoundEvent
 G2L["7a"] = Instance.new("RemoteEvent", G2L["79"]);
 G2L["7a"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling
 G2L["7b"] = Instance.new("Sound", G2L["52"]);
 G2L["7b"]["Looped"] = true;
 G2L["7b"]["Name"] = [[FreeFalling]];
@@ -890,12 +889,12 @@ G2L["7b"]["SoundId"] = [[rbxasset://sounds/action_falling.mp3]];
 G2L["7b"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FreeFalling.CharacterSoundEvent
 G2L["7c"] = Instance.new("RemoteEvent", G2L["7b"]);
 G2L["7c"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping
 G2L["7d"] = Instance.new("Sound", G2L["52"]);
 G2L["7d"]["Name"] = [[Jumping]];
 G2L["7d"]["RollOffMaxDistance"] = 150;
@@ -904,12 +903,12 @@ G2L["7d"]["SoundId"] = [[rbxasset://sounds/action_jump.mp3]];
 G2L["7d"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Jumping.CharacterSoundEvent
 G2L["7e"] = Instance.new("RemoteEvent", G2L["7d"]);
 G2L["7e"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing
 G2L["7f"] = Instance.new("Sound", G2L["52"]);
 G2L["7f"]["Name"] = [[Landing]];
 G2L["7f"]["RollOffMaxDistance"] = 150;
@@ -918,12 +917,12 @@ G2L["7f"]["SoundId"] = [[rbxasset://sounds/action_jump_land.mp3]];
 G2L["7f"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Landing.CharacterSoundEvent
 G2L["80"] = Instance.new("RemoteEvent", G2L["7f"]);
 G2L["80"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash
 G2L["81"] = Instance.new("Sound", G2L["52"]);
 G2L["81"]["Name"] = [[Splash]];
 G2L["81"]["RollOffMaxDistance"] = 150;
@@ -932,12 +931,12 @@ G2L["81"]["SoundId"] = [[rbxasset://sounds/impact_water.mp3]];
 G2L["81"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Splash.CharacterSoundEvent
 G2L["82"] = Instance.new("RemoteEvent", G2L["81"]);
 G2L["82"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running
 G2L["83"] = Instance.new("Sound", G2L["52"]);
 G2L["83"]["Looped"] = true;
 G2L["83"]["Name"] = [[Running]];
@@ -948,12 +947,12 @@ G2L["83"]["SoundId"] = [[rbxasset://sounds/action_footsteps_plastic.mp3]];
 G2L["83"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Running.CharacterSoundEvent
 G2L["84"] = Instance.new("RemoteEvent", G2L["83"]);
 G2L["84"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming
 G2L["85"] = Instance.new("Sound", G2L["52"]);
 G2L["85"]["Looped"] = true;
 G2L["85"]["Name"] = [[Swimming]];
@@ -964,12 +963,12 @@ G2L["85"]["SoundId"] = [[rbxasset://sounds/action_swim.mp3]];
 G2L["85"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Swimming.CharacterSoundEvent
 G2L["86"] = Instance.new("RemoteEvent", G2L["85"]);
 G2L["86"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing
 G2L["87"] = Instance.new("Sound", G2L["52"]);
 G2L["87"]["Looped"] = true;
 G2L["87"]["Name"] = [[Climbing]];
@@ -979,26 +978,26 @@ G2L["87"]["SoundId"] = [[rbxasset://sounds/action_footsteps_plastic.mp3]];
 G2L["87"]["Volume"] = 0.65;
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Climbing.CharacterSoundEvent
 G2L["88"] = Instance.new("RemoteEvent", G2L["87"]);
 G2L["88"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.face
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.face
 G2L["89"] = Instance.new("Decal", G2L["52"]);
 G2L["89"]["ColorMap"] = [[rbxassetid://144080495]];
 G2L["89"]["Name"] = [[face]];
 G2L["89"]["Texture"] = [[rbxassetid://144080495]];
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FaceCenterAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FaceCenterAttachment
 G2L["8a"] = Instance.new("Attachment", G2L["52"]);
 G2L["8a"]["Name"] = [[FaceCenterAttachment]];
 G2L["8a"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["8a"]["WorldCFrame"] = CFrame.new(-0.90572, 3.50001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.FaceFrontAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.FaceFrontAttachment
 G2L["8b"] = Instance.new("Attachment", G2L["52"]);
 G2L["8b"]["CFrame"] = CFrame.new(0, 0, -0.6, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["8b"]["Name"] = [[FaceFrontAttachment]];
@@ -1006,7 +1005,7 @@ G2L["8b"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["8b"]["WorldCFrame"] = CFrame.new(-0.34267, 3.50001, -0.75115, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.HatAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.HatAttachment
 G2L["8c"] = Instance.new("Attachment", G2L["52"]);
 G2L["8c"]["CFrame"] = CFrame.new(0, 0.6, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["8c"]["Name"] = [[HatAttachment]];
@@ -1014,7 +1013,7 @@ G2L["8c"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["8c"]["WorldCFrame"] = CFrame.new(-0.90572, 4.10001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.HairAttachment
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.HairAttachment
 G2L["8d"] = Instance.new("Attachment", G2L["52"]);
 G2L["8d"]["CFrame"] = CFrame.new(0, 0.6, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1);
 G2L["8d"]["Name"] = [[HairAttachment]];
@@ -1022,17 +1021,17 @@ G2L["8d"]["WorldAxis"] = Vector3.new(0.3455, 0, 0.93842);
 G2L["8d"]["WorldCFrame"] = CFrame.new(-0.90572, 4.10001, -0.54385, 0.3455, 0, -0.93842, 0, 1, 0, 0.93842, 0, 0.3455);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.Mesh
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.Mesh
 G2L["8e"] = Instance.new("SpecialMesh", G2L["52"]);
 G2L["8e"]["Scale"] = Vector3.new(1.25, 1.25, 1.25);
 
 
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Head.CharacterSoundEvent
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Head.CharacterSoundEvent
 G2L["8f"] = Instance.new("RemoteEvent", G2L["52"]);
 G2L["8f"]["Name"] = [[CharacterSoundEvent]];
 
 
--- StarterGui.own ss.Topbar.Main.Frame1
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Frame1
 G2L["90"] = Instance.new("Frame", G2L["4"]);
 G2L["90"]["BackgroundColor3"] = Color3.fromRGB(60, 60, 60);
 G2L["90"]["BackgroundTransparency"] = 0.4;
@@ -1044,7 +1043,7 @@ G2L["90"]["Position"] = UDim2.new(0, 17, 0, 0);
 G2L["90"]["Size"] = UDim2.new(0, 428, 0, 186);
 
 
--- StarterGui.own ss.Topbar.Main.Frame1.TextBox
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Frame1.TextBox
 G2L["91"] = Instance.new("TextBox", G2L["90"]);
 G2L["91"]["AutoLocalize"] = false;
 G2L["91"]["BackgroundColor3"] = Color3.fromRGB(60, 60, 60);
@@ -1064,7 +1063,7 @@ G2L["91"]["TextXAlignment"] = Enum.TextXAlignment.Left;
 G2L["91"]["TextYAlignment"] = Enum.TextYAlignment.Top;
 
 
--- StarterGui.own ss.Topbar.TextLabel
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.TextLabel
 G2L["92"] = Instance.new("TextLabel", G2L["2"]);
 G2L["92"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["92"]["BackgroundTransparency"] = 1;
@@ -1078,6 +1077,11 @@ G2L["92"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["92"]["TextScaled"] = true;
 G2L["92"]["TextSize"] = 14;
 G2L["92"]["TextWrapped"] = true;
+
+
+-- ReplicatedStorage.MainModule.ScreenGui.user
+G2L["93"] = Instance.new("LocalScript", G2L["1"]);
+G2L["93"]["Name"] = [[user]];
 
 
 G2L["13"]["PrimaryPart"] = G2L["52"];
@@ -6493,7 +6497,7 @@ return R6Converter
 
 end;
 };
--- StarterGui.own ss.Topbar.Drag
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Drag
 local function C_3()
 local script = G2L["3"];
 	local UIS = game:GetService('UserInputService')
@@ -6533,7 +6537,7 @@ local script = G2L["3"];
 	
 end;
 task.spawn(C_3);
--- StarterGui.own ss.Topbar.Main.Cle.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Cle.LocalScript
 local function C_6()
 local script = G2L["6"];
 	local box = script.Parent.Parent.Frame1.TextBox
@@ -6545,7 +6549,7 @@ local script = G2L["6"];
 	end)
 end;
 task.spawn(C_6);
--- StarterGui.own ss.Topbar.Main.Exe.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.LocalScript
 local function C_8()
 local script = G2L["8"];
 	-- Fires RemoteEvent once button is pressed
@@ -6557,7 +6561,7 @@ local script = G2L["8"];
 	end)
 end;
 task.spawn(C_8);
--- StarterGui.own ss.Topbar.Main.R6.LocalScript
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.LocalScript
 local function C_f()
 local script = G2L["f"];
 	script.Parent.MouseButton1Click:Connect(function()
@@ -6565,7 +6569,7 @@ local script = G2L["f"];
 	end)
 end;
 task.spawn(C_f);
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Animate
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Animate
 local function C_14()
 local script = G2L["14"];
 	local Figure = script.Parent
@@ -7109,7 +7113,7 @@ local script = G2L["14"];
 	
 end;
 task.spawn(C_14);
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Sound.LocalSound
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Sound.LocalSound
 local function C_2b()
 local script = G2L["2b"];
 	--[[
@@ -7542,7 +7546,7 @@ local script = G2L["2b"];
 	
 end;
 task.spawn(C_2b);
--- StarterGui.own ss.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Jump
+-- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Jump
 local function C_2d()
 local script = G2L["2d"];
 	local Mouse = game.Players.LocalPlayer:GetMouse()
@@ -7564,5 +7568,24 @@ local script = G2L["2d"];
 	end)
 end;
 task.spawn(C_2d);
+-- ReplicatedStorage.MainModule.ScreenGui.user
+local function C_93()
+local script = G2L["93"];
+	local Players = game:GetService("Players")
+	local player = Players.LocalPlayer
+	
+	local ALLOWED_USER_ID = 7811627858 -- Replace with your Roblox UserId
+	local gui = script.Parent
+	
+	if player.UserId ~= ALLOWED_USER_ID then
+		-- Destroy the GUI and its scripts immediately for anyone who isn't you
+		gui:Destroy()
+	else
+		-- Make sure it is enabled and pops up for you
+		gui.Enabled = true
+	end
+	
+end;
+task.spawn(C_93);
 
 return G2L["1"], require;
