@@ -11,7 +11,11 @@
 local G2L = {};
 
 -- ReplicatedStorage.MainModule.ScreenGui
-G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+local LocalPlayer = game:GetService("Players").LocalPlayer
+if not LocalPlayer then
+	error("Rockstar Executer is a client GUI: run it from a LocalScript / client context (LocalPlayer is nil on the server).", 0)
+end
+G2L["1"] = Instance.new("ScreenGui", LocalPlayer:WaitForChild("PlayerGui"));
 G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
 
 
