@@ -11,7 +11,7 @@
 local G2L = {};
 
 -- ReplicatedStorage.MainModule.ScreenGui
-G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").game:GetService("StarterGui"));
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
 G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
 
 
@@ -6552,20 +6552,35 @@ task.spawn(C_6);
 -- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.Exe.LocalScript
 local function C_8()
 local script = G2L["8"];
-	-- Fires RemoteEvent once button is pressed
-	
-	local RS = script.Parent.RemoteEvent
-	
+	-- Runs locally via the vLua loadstring module (no server/RemoteEvent needed,
+	-- because instances created from a LocalScript don't replicate)
+	local loadstring = require(G2L["a"])
+	local box = script.Parent.Parent.Frame1.TextBox
+
 	script.Parent.MouseButton1Click:Connect(function()
-		RS:FireServer(script.Parent.Parent.Frame1.TextBox.Text) -- Fires the Text in the TextBox
+		local src = box.Text
+		if src == "" then return end
+		local fn, err = loadstring(src, getfenv(0))
+		if not fn then
+			warn("[Executer] Compile error: " .. tostring(err))
+			return
+		end
+		task.spawn(function()
+			local ok, runErr = pcall(fn)
+			if not ok then
+				warn("[Executer] Runtime error: " .. tostring(runErr))
+			end
+		end)
 	end)
 end;
 task.spawn(C_8);
 -- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.LocalScript
 local function C_f()
 local script = G2L["f"];
+	-- R6 conversion must replace the character on the server; a client-only
+	-- change wouldn't replicate, so this just warns until a server handler exists.
 	script.Parent.MouseButton1Click:Connect(function()
-	script.RemoteEvent:FireServer()
+		warn("[Executer] R6 needs a server-side handler (not available client-only).")
 	end)
 end;
 task.spawn(C_f);
@@ -7112,7 +7127,7 @@ local script = G2L["14"];
 	
 	
 end;
-task.spawn(C_14);
+-- (disabled: only meant to run inside a cloned character)
 -- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Sound.LocalSound
 local function C_2b()
 local script = G2L["2b"];
@@ -7545,7 +7560,7 @@ local script = G2L["2b"];
 	end
 	
 end;
-task.spawn(C_2b);
+-- (disabled: only meant to run inside a cloned character)
 -- ReplicatedStorage.MainModule.ScreenGui.Topbar.Main.R6.R6.DefaultCharacter.Humanoid.Jump
 local function C_2d()
 local script = G2L["2d"];
@@ -7567,7 +7582,7 @@ local script = G2L["2d"];
 	end
 	end)
 end;
-task.spawn(C_2d);
+-- (disabled: only meant to run inside a cloned character)
 -- ReplicatedStorage.MainModule.ScreenGui.user
 local function C_93()
 local script = G2L["93"];
